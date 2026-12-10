@@ -1,0 +1,6 @@
+{
+  "name": "ProKit Studio",
+  "description": "Studio desain jersey olahraga multi-cabor dengan ekspor Tech Pack PNG & PDF siap produksi untuk konveksi dan sablon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
